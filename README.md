@@ -11,6 +11,15 @@
 - Geo-mapping of threat sources
 - Database management utilities
 
+## Requirements
+
+All Python dependencies are listed in `requirements.txt`.
+
+Install them with:
+```
+pip install -r requirements.txt
+```
+
 ## How to Use
 
 1. **Capture Network Packets**
@@ -39,6 +48,15 @@
 - **fix_db.py**: Fixes or updates the database schema/data.
 - **NTAVis_bot.py**: Sends Telegram alerts for detected threats (configure your own TOKEN and CHAT_ID).
 - **streamlit_dashboard.py**: Main dashboard for data visualization.
+- **app.py**, **dashboard.py**: Alternative dashboard scripts.
+
+## Project Structure
+
+- `app.py`, `dashboard.py`, etc.: Project scripts
+- `index.html`: Website landing page
+- `requirements.txt`: Python dependencies
+- `README.md`: Project documentation
+- `LICENSE`: Usage terms
 
 ## Author
 
@@ -46,4 +64,5 @@ Muhammad Hadif Shah Bin Mohd Hadli Shah
 
 ## License
 
-This project is for Network Traffic Analysis & Visualisation System Final Year Project.
+See the `LICENSE` file.  
+This project is for academic/demo purposes only.
