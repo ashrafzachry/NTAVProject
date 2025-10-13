@@ -1,3 +1,6 @@
+# capture.py
+# Captures network packets using Scapy and processes them for analysis.
+
 from scapy.all import sniff, IP, TCP, UDP
 import sqlite3
 from datetime import datetime
@@ -8,8 +11,8 @@ DB_PATH = "packets.db"
 GEOIP_DB = "GeoLite2-City.mmdb"  # Path to .mmdb file
 
 # Telegram Bot credentials
-TOKEN = "8474674007:AAGna-oOAd6R9vgcmGPDjGPCJP93vSlLyDs"
-CHAT_ID = "827022419"
+TOKEN = "YOUR_TELEGRAM_BOT_TOKEN"
+CHAT_ID = "YOUR_CHAT_ID"
 
 def init_db():
     conn = sqlite3.connect(DB_PATH, check_same_thread=False)
