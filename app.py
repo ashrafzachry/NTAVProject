@@ -66,7 +66,7 @@ def login():
     username = st.text_input("Username", key="login_username")
     password = st.text_input("Password", type="password", key="login_password")
     login_btn = st.button("Login")
-    if login_btn and username == "NTAVis" and password == "hadifshah":
+    if login_btn and username == "YOUR_USERNAME" and password == "YOUR_PASSWORD":
         st.session_state["logged_in"] = True
         st.rerun()
     elif login_btn:
