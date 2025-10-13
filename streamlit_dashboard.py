@@ -1,3 +1,6 @@
+# streamlit_dashboard.py
+# Streamlit app for visualizing network traffic and detected threats.
+
 import streamlit as st
 import sqlite3
 import pandas as pd
