@@ -48,11 +48,11 @@ pip install -r requirements.txt
 - **fix_db.py**: Fixes or updates the database schema/data.
 - **NTAVis_bot.py**: Sends Telegram alerts for detected threats (configure your own TOKEN and CHAT_ID).
 - **streamlit_dashboard.py**: Main dashboard for data visualization.
-- **app.py**, **dashboard.py**: Alternative dashboard scripts.
+- **app.py**: Alternative dashboard scripts.
 
 ## Project Structure
 
-- `app.py`, `dashboard.py`, etc.: Project scripts
+- `app.py`: Project scripts
 - `index.html`: Website landing page
 - `requirements.txt`: Python dependencies
 - `README.md`: Project documentation
