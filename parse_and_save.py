@@ -1,3 +1,6 @@
+# parse_and_save.py
+# Parses raw packet data and saves it to the database.
+
 import sqlite3
 from scapy.all import sniff, IP, TCP, UDP
 from datetime import datetime
