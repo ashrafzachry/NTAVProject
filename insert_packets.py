@@ -1,3 +1,6 @@
+# insert_packets.py
+# Inserts sample or real packet data into the database, including geolocation.
+
 import geoip2.database
 import sqlite3
 from datetime import datetime
