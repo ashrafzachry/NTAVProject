@@ -1,7 +1,7 @@
 import requests
 
-TOKEN = "8474674007:AAGna-oOAd6R9vgcmGPDjGPCJP93vSlLyDs"  
-CHAT_ID = "827022419"
+TOKEN = "YOUR_TELEGRAM_BOT_TOKEN"  
+CHAT_ID = "YOUR_CHAT_ID"
 
 def send_telegram_alert(message):
     url = f"https://api.telegram.org/bot{TOKEN}/sendMessage"
