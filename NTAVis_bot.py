@@ -1,3 +1,7 @@
+# NTAVis_bot.py
+# Sends Telegram alerts when threats are detected in network traffic.
+# NOTE: Replace TOKEN and CHAT_ID with your own credentials.
+
 import requests
 
 TOKEN = "YOUR_TELEGRAM_BOT_TOKEN"  
