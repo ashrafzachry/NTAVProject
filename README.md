@@ -65,4 +65,4 @@ Muhammad Hadif Shah Bin Mohd Hadli Shah
 ## License
 
 See the `LICENSE` file.  
-This project is for academic/demo purposes only.
+This project is for Network Traffic Analsysis & Visualisation System.
